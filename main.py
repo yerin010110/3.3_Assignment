@@ -3,6 +3,9 @@ import random
 from dataclasses import dataclass
 from typing import Callable, Dict, List, Tuple
 
+import matplotlib
+
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from bandit import BernoulliBandit, GaussianBandit

@@ -35,13 +35,13 @@
 
 ## 6-1. 실행 결과 요약 (seed=42, steps=1000)
 - Bernoulli
-  - Random: final_reward=403, arm_counts=[191, 218, 201, 210, 180]
-  - Greedy: final_reward=209, arm_counts=[1000, 0, 0, 0, 0]
-  - Epsilon-Greedy (0.1): final_reward=731, arm_counts=[12, 108, 21, 840, 19]
+  - Random: final_reward=369, arm_counts=[204, 198, 198, 197, 203]
+  - Greedy: final_reward=812, arm_counts=[0, 0, 0, 1000, 0]
+  - Epsilon-Greedy (0.1): final_reward=753, arm_counts=[19, 68, 25, 869, 19]
 - Gaussian (std=0.1)
-  - Random: final_reward=353.663, arm_counts=[210, 178, 215, 183, 214]
-  - Greedy: final_reward=796.297, arm_counts=[0, 0, 0, 1000, 0]
-  - Epsilon-Greedy (0.1): final_reward=730.353, arm_counts=[47, 19, 21, 868, 45]
+  - Random: final_reward=381.583, arm_counts=[184, 184, 202, 213, 217]
+  - Greedy: final_reward=101.523, arm_counts=[0, 0, 1000, 0, 0]
+  - Epsilon-Greedy (0.1): final_reward=728.649, arm_counts=[24, 17, 26, 866, 67]
 
 ## 7. 질문 답변
 - Greedy 전략은 왜 실패할 수 있나?
